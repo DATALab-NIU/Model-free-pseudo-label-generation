@@ -95,8 +95,10 @@ consider citing:
 
 ```bibtex
 @article{Rahman2026cv,
-  title={A Resource-Efficient and Transparent Model-Free Framework for Pseudo-Label Generation in Material CT Scans},
+  title={TEMPL: A resource-efficient and transparent model-free framework for pseudo-label generation in material CT scans},
   author={Rahman, Ashiqur; Seethi, Venkata Devesh Reddy; Yunker, Austin; Kettimuthu, Rajkumar; and Alhoori, Hamed;},
-  year={2026}
+  year={2026},
+  doi="10.48550/arXiv.2610.28974"
 }
 ```
+
